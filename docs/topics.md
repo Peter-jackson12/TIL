@@ -7,12 +7,13 @@
 날짜를 기억하지 못해도 주제로 기록을 찾을 수 있게 만든 색인입니다.
 각 기록 머리말의 단계 표기를 기준으로 정리합니다. [목차 갱신 기준](./index-format.md)
 
-[ML (39)](#topic-1) · [Quant (33)](#topic-2) · [DevOps (32)](#topic-3) · [Stats (26)](#topic-4) · [Python (17)](#topic-5) · [Data Engineering (13)](#topic-6) · [SQL (10)](#topic-7) · [AI DevOps (9)](#topic-8) · [AI (7)](#topic-9) · [Algo (7)](#topic-10) · [Git (5)](#topic-11) · [Product Analytics (5)](#topic-12) · [EDA (4)](#topic-13) · [Math (4)](#topic-14) · [Viz (4)](#topic-15) · [OOP (3)](#topic-16) · [BI (2)](#topic-17) · [Data Eng (2)](#topic-18) · [Microstructure (2)](#topic-19) · [A-B Test (1)](#topic-20) · [Collaboration (1)](#topic-21) · [Data (1)](#topic-22) · [Economics (1)](#topic-23) · [Infra (1)](#topic-24) · [OR (1)](#topic-25) · [Pandas (1)](#topic-26) · [Tools (1)](#topic-27)
+[ML (40)](#topic-1) · [Quant (34)](#topic-2) · [DevOps (32)](#topic-3) · [Stats (26)](#topic-4) · [Python (17)](#topic-5) · [Data Engineering (13)](#topic-6) · [SQL (10)](#topic-7) · [AI DevOps (9)](#topic-8) · [AI (8)](#topic-9) · [Algo (7)](#topic-10) · [Git (5)](#topic-11) · [Product Analytics (5)](#topic-12) · [EDA (4)](#topic-13) · [Math (4)](#topic-14) · [Viz (4)](#topic-15) · [OOP (3)](#topic-16) · [BI (2)](#topic-17) · [Data Eng (2)](#topic-18) · [Microstructure (2)](#topic-19) · [A-B Test (1)](#topic-20) · [Collaboration (1)](#topic-21) · [Data (1)](#topic-22) · [Economics (1)](#topic-23) · [Infra (1)](#topic-24) · [OR (1)](#topic-25) · [Pandas (1)](#topic-26) · [Tools (1)](#topic-27)
 
 <a id="topic-1"></a>
 
-### ML (39건)
+### ML (40건)
 
+- [2026-12-02](../2026-12/2026-12-02.md) · 표본 외 적합도·미래 예측·거래 성과의 차이와 브라우저 내장 AI
 - [2026-11-26](../2026-11/2026-11-26.md) · 피트니스 이미지 분류 프로젝트: ResNet18 전이학습·EDA·전처리·오류 분석·VLM·실험 설계와 재현성
 - [2026-11-24](../2026-11/2026-11-24.md) · 이미지 임베딩·ResNet18·군집화·객체 탐지 오류 분석, AI 하네스·구독제, 경매·메커니즘 디자인·복리 비대칭
 - [2026-11-16](../2026-11/2026-11-16.md) · Transformer Q/K/V·KV 캐시·MLP, CNN/OCR·DB·API, 시가 단일가와 스캘핑 전략 검증
@@ -55,8 +56,9 @@
 
 <a id="topic-2"></a>
 
-### Quant (33건)
+### Quant (34건)
 
+- [2026-12-02](../2026-12/2026-12-02.md) · 표본 외 적합도·미래 예측·거래 성과의 차이와 브라우저 내장 AI
 - [2026-11-29](../2026-11/2026-11-29.md) · 주식 전략 탐색에서의 부트스트랩 검정: 시계열 의존성과 후보 선택 편향
 - [2026-11-24](../2026-11/2026-11-24.md) · 이미지 임베딩·ResNet18·군집화·객체 탐지 오류 분석, AI 하네스·구독제, 경매·메커니즘 디자인·복리 비대칭
 - [2026-11-16](../2026-11/2026-11-16.md) · Transformer Q/K/V·KV 캐시·MLP, CNN/OCR·DB·API, 시가 단일가와 스캘핑 전략 검증
@@ -230,8 +232,9 @@
 
 <a id="topic-9"></a>
 
-### AI (7건)
+### AI (8건)
 
+- [2026-12-02](../2026-12/2026-12-02.md) · 표본 외 적합도·미래 예측·거래 성과의 차이와 브라우저 내장 AI
 - [2026-11-26](../2026-11/2026-11-26.md) · 피트니스 이미지 분류 프로젝트: ResNet18 전이학습·EDA·전처리·오류 분석·VLM·실험 설계와 재현성
 - [2026-11-24](../2026-11/2026-11-24.md) · 이미지 임베딩·ResNet18·군집화·객체 탐지 오류 분석, AI 하네스·구독제, 경매·메커니즘 디자인·복리 비대칭
 - [2026-11-16](../2026-11/2026-11-16.md) · Transformer Q/K/V·KV 캐시·MLP, CNN/OCR·DB·API, 시가 단일가와 스캘핑 전략 검증
