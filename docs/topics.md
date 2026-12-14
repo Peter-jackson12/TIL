@@ -7,7 +7,7 @@
 날짜를 기억하지 못해도 주제로 기록을 찾을 수 있게 만든 색인입니다.
 각 기록 머리말의 단계 표기를 기준으로 정리합니다. [목차 갱신 기준](./index-format.md)
 
-[ML (47)](#topic-1) · [Quant (40)](#topic-2) · [DevOps (37)](#topic-3) · [Stats (30)](#topic-4) · [Python (19)](#topic-5) · [AI (16)](#topic-6) · [Data Engineering (13)](#topic-7) · [SQL (10)](#topic-8) · [AI DevOps (9)](#topic-9) · [Algo (7)](#topic-10) · [Git (5)](#topic-11) · [Math (5)](#topic-12) · [Product Analytics (5)](#topic-13) · [EDA (4)](#topic-14) · [Viz (4)](#topic-15) · [OOP (3)](#topic-16) · [BI (2)](#topic-17) · [Data Eng (2)](#topic-18) · [Microstructure (2)](#topic-19) · [A-B Test (1)](#topic-20) · [Collaboration (1)](#topic-21) · [Data (1)](#topic-22) · [Economics (1)](#topic-23) · [Infra (1)](#topic-24) · [OR (1)](#topic-25) · [Pandas (1)](#topic-26) · [Tools (1)](#topic-27)
+[ML (47)](#topic-1) · [Quant (41)](#topic-2) · [DevOps (37)](#topic-3) · [Stats (30)](#topic-4) · [Python (19)](#topic-5) · [AI (17)](#topic-6) · [Data Engineering (13)](#topic-7) · [SQL (10)](#topic-8) · [AI DevOps (9)](#topic-9) · [Algo (7)](#topic-10) · [Git (5)](#topic-11) · [Math (5)](#topic-12) · [Product Analytics (5)](#topic-13) · [EDA (4)](#topic-14) · [Viz (4)](#topic-15) · [OOP (3)](#topic-16) · [BI (2)](#topic-17) · [Data Eng (2)](#topic-18) · [Microstructure (2)](#topic-19) · [A-B Test (1)](#topic-20) · [Collaboration (1)](#topic-21) · [Data (1)](#topic-22) · [Economics (1)](#topic-23) · [Infra (1)](#topic-24) · [OR (1)](#topic-25) · [Pandas (1)](#topic-26) · [Tools (1)](#topic-27)
 
 <a id="topic-1"></a>
 
@@ -63,8 +63,9 @@
 
 <a id="topic-2"></a>
 
-### Quant (40건)
+### Quant (41건)
 
+- [2026-12-14](../2026-12/2026-12-14.md) · 긴 컨텍스트와 위키의 역할, 기업행사와 시점 기준 데이터
 - [2026-12-11](../2026-12/2026-12-11.md) · RAG 답변의 근거성과 회귀 검사, 강화학습의 에폭, 후보 선택 절차의 검증
 - [2026-12-10](../2026-12/2026-12-10.md) · 추천 단위와 재정렬, RAG의 검색 개수 평가, 운용과 독립 검증의 분리
 - [2026-12-09](../2026-12/2026-12-09.md) · RAG의 문맥과 검색, 한국어 임베딩의 입력 한도, 주문 요청 한도와 전송 간격
@@ -209,8 +210,9 @@
 
 <a id="topic-6"></a>
 
-### AI (16건)
+### AI (17건)
 
+- [2026-12-14](../2026-12/2026-12-14.md) · 긴 컨텍스트와 위키의 역할, 기업행사와 시점 기준 데이터
 - [2026-12-13](../2026-12/2026-12-13.md) · 무리수와 초월수, 문서의 인용 필드, 코딩 에이전트의 하네스와 모델
 - [2026-12-12](../2026-12/2026-12-12.md) · 퍼플렉시티와 작업 벤치마크, 모델 리뷰의 사용량과 품질 비교
 - [2026-12-11](../2026-12/2026-12-11.md) · RAG 답변의 근거성과 회귀 검사, 강화학습의 에폭, 후보 선택 절차의 검증
