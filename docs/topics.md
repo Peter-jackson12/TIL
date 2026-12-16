@@ -7,7 +7,7 @@
 날짜를 기억하지 못해도 주제로 기록을 찾을 수 있게 만든 색인입니다.
 각 기록 머리말의 단계 표기를 기준으로 정리합니다. [목차 갱신 기준](./index-format.md)
 
-[ML (48)](#topic-1) · [Quant (41)](#topic-2) · [DevOps (37)](#topic-3) · [Stats (30)](#topic-4) · [Python (20)](#topic-5) · [AI (18)](#topic-6) · [Data Engineering (13)](#topic-7) · [SQL (10)](#topic-8) · [AI DevOps (9)](#topic-9) · [Algo (7)](#topic-10) · [Git (5)](#topic-11) · [Math (5)](#topic-12) · [Product Analytics (5)](#topic-13) · [EDA (4)](#topic-14) · [Viz (4)](#topic-15) · [OOP (3)](#topic-16) · [BI (2)](#topic-17) · [Data Eng (2)](#topic-18) · [Microstructure (2)](#topic-19) · [A-B Test (1)](#topic-20) · [Collaboration (1)](#topic-21) · [Data (1)](#topic-22) · [Economics (1)](#topic-23) · [Infra (1)](#topic-24) · [OR (1)](#topic-25) · [Pandas (1)](#topic-26) · [Tools (1)](#topic-27)
+[ML (48)](#topic-1) · [Quant (41)](#topic-2) · [DevOps (38)](#topic-3) · [Stats (30)](#topic-4) · [Python (20)](#topic-5) · [AI (19)](#topic-6) · [Data Engineering (13)](#topic-7) · [SQL (10)](#topic-8) · [AI DevOps (9)](#topic-9) · [Algo (7)](#topic-10) · [Git (5)](#topic-11) · [Math (5)](#topic-12) · [Product Analytics (5)](#topic-13) · [EDA (4)](#topic-14) · [Viz (4)](#topic-15) · [OOP (3)](#topic-16) · [BI (2)](#topic-17) · [Data Eng (2)](#topic-18) · [Microstructure (2)](#topic-19) · [A-B Test (1)](#topic-20) · [Collaboration (1)](#topic-21) · [Data (1)](#topic-22) · [Economics (1)](#topic-23) · [Infra (1)](#topic-24) · [OR (1)](#topic-25) · [Pandas (1)](#topic-26) · [Tools (1)](#topic-27)
 
 <a id="topic-1"></a>
 
@@ -110,8 +110,9 @@
 
 <a id="topic-3"></a>
 
-### DevOps (37건)
+### DevOps (38건)
 
+- [2026-12-16](../2026-12/2026-12-16.md) · MCP에서 도구 응답과 작업 결과 구분하기, Git 브랜치와 워크트리의 관계
 - [2026-12-13](../2026-12/2026-12-13.md) · 무리수와 초월수, 문서의 인용 필드, 코딩 에이전트의 하네스와 모델
 - [2026-12-08](../2026-12/2026-12-08.md) · RAG 검색과 생성의 분리, 실행 환경의 경계, 공매도와 가격 발견
 - [2026-12-06](../2026-12/2026-12-06.md) · 피트니스 실험 결과 발표, AI 평가와 리뷰, 백테스트 검증 원리
@@ -212,8 +213,9 @@
 
 <a id="topic-6"></a>
 
-### AI (18건)
+### AI (19건)
 
+- [2026-12-16](../2026-12/2026-12-16.md) · MCP에서 도구 응답과 작업 결과 구분하기, Git 브랜치와 워크트리의 관계
 - [2026-12-15](../2026-12/2026-12-15.md) · 워크플로와 에이전트의 차이, 입력 검증, 최소 대조쌍으로 모델 평가하기
 - [2026-12-14](../2026-12/2026-12-14.md) · 긴 컨텍스트와 위키의 역할, 기업행사와 시점 기준 데이터
 - [2026-12-13](../2026-12/2026-12-13.md) · 무리수와 초월수, 문서의 인용 필드, 코딩 에이전트의 하네스와 모델
