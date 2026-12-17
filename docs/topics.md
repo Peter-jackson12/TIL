@@ -7,7 +7,7 @@
 날짜를 기억하지 못해도 주제로 기록을 찾을 수 있게 만든 색인입니다.
 각 기록 머리말의 단계 표기를 기준으로 정리합니다. [목차 갱신 기준](./index-format.md)
 
-[ML (48)](#topic-1) · [Quant (41)](#topic-2) · [DevOps (38)](#topic-3) · [Stats (30)](#topic-4) · [Python (20)](#topic-5) · [AI (19)](#topic-6) · [Data Engineering (13)](#topic-7) · [SQL (10)](#topic-8) · [AI DevOps (9)](#topic-9) · [Algo (7)](#topic-10) · [Git (5)](#topic-11) · [Math (5)](#topic-12) · [Product Analytics (5)](#topic-13) · [EDA (4)](#topic-14) · [Viz (4)](#topic-15) · [OOP (3)](#topic-16) · [BI (2)](#topic-17) · [Data Eng (2)](#topic-18) · [Microstructure (2)](#topic-19) · [A-B Test (1)](#topic-20) · [Collaboration (1)](#topic-21) · [Data (1)](#topic-22) · [Economics (1)](#topic-23) · [Infra (1)](#topic-24) · [OR (1)](#topic-25) · [Pandas (1)](#topic-26) · [Tools (1)](#topic-27)
+[ML (48)](#topic-1) · [Quant (41)](#topic-2) · [DevOps (38)](#topic-3) · [Stats (30)](#topic-4) · [Python (21)](#topic-5) · [AI (20)](#topic-6) · [Data Engineering (13)](#topic-7) · [SQL (10)](#topic-8) · [AI DevOps (9)](#topic-9) · [Algo (7)](#topic-10) · [Git (5)](#topic-11) · [Math (5)](#topic-12) · [Product Analytics (5)](#topic-13) · [EDA (4)](#topic-14) · [Viz (4)](#topic-15) · [OOP (3)](#topic-16) · [BI (2)](#topic-17) · [Data Eng (2)](#topic-18) · [Microstructure (2)](#topic-19) · [A-B Test (1)](#topic-20) · [Collaboration (1)](#topic-21) · [Data (1)](#topic-22) · [Economics (1)](#topic-23) · [Infra (1)](#topic-24) · [OR (1)](#topic-25) · [Pandas (1)](#topic-26) · [Tools (1)](#topic-27)
 
 <a id="topic-1"></a>
 
@@ -188,8 +188,9 @@
 
 <a id="topic-5"></a>
 
-### Python (20건)
+### Python (21건)
 
+- [2026-12-17](../2026-12/2026-12-17.md) · Tool Calling의 실행 흐름과 검증, QR 코드의 오류 정정과 훼손 면적
 - [2026-12-15](../2026-12/2026-12-15.md) · 워크플로와 에이전트의 차이, 입력 검증, 최소 대조쌍으로 모델 평가하기
 - [2026-12-08](../2026-12/2026-12-08.md) · RAG 검색과 생성의 분리, 실행 환경의 경계, 공매도와 가격 발견
 - [2026-12-03](../2026-12/2026-12-03.md) · 피트니스 발표 디자인 비교, 아키텍처와 워크플로, JSON 변환과 저장 형식
@@ -213,8 +214,9 @@
 
 <a id="topic-6"></a>
 
-### AI (19건)
+### AI (20건)
 
+- [2026-12-17](../2026-12/2026-12-17.md) · Tool Calling의 실행 흐름과 검증, QR 코드의 오류 정정과 훼손 면적
 - [2026-12-16](../2026-12/2026-12-16.md) · MCP에서 도구 응답과 작업 결과 구분하기, Git 브랜치와 워크트리의 관계
 - [2026-12-15](../2026-12/2026-12-15.md) · 워크플로와 에이전트의 차이, 입력 검증, 최소 대조쌍으로 모델 평가하기
 - [2026-12-14](../2026-12/2026-12-14.md) · 긴 컨텍스트와 위키의 역할, 기업행사와 시점 기준 데이터
