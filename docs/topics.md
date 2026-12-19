@@ -7,7 +7,7 @@
 날짜를 기억하지 못해도 주제로 기록을 찾을 수 있게 만든 색인입니다.
 각 기록 머리말의 단계 표기를 기준으로 정리합니다. [목차 갱신 기준](./index-format.md)
 
-[ML (48)](#topic-1) · [Quant (42)](#topic-2) · [DevOps (38)](#topic-3) · [Stats (30)](#topic-4) · [AI (21)](#topic-5) · [Python (21)](#topic-6) · [Data Engineering (13)](#topic-7) · [SQL (10)](#topic-8) · [AI DevOps (9)](#topic-9) · [Algo (7)](#topic-10) · [Git (5)](#topic-11) · [Math (5)](#topic-12) · [Product Analytics (5)](#topic-13) · [EDA (4)](#topic-14) · [Viz (4)](#topic-15) · [OOP (3)](#topic-16) · [BI (2)](#topic-17) · [Data Eng (2)](#topic-18) · [Microstructure (2)](#topic-19) · [A-B Test (1)](#topic-20) · [Collaboration (1)](#topic-21) · [Data (1)](#topic-22) · [Economics (1)](#topic-23) · [Infra (1)](#topic-24) · [OR (1)](#topic-25) · [Pandas (1)](#topic-26) · [Tools (1)](#topic-27)
+[ML (48)](#topic-1) · [Quant (42)](#topic-2) · [DevOps (38)](#topic-3) · [Stats (30)](#topic-4) · [AI (22)](#topic-5) · [Python (21)](#topic-6) · [Data Engineering (13)](#topic-7) · [SQL (10)](#topic-8) · [AI DevOps (9)](#topic-9) · [Algo (7)](#topic-10) · [Git (5)](#topic-11) · [Math (5)](#topic-12) · [Product Analytics (5)](#topic-13) · [EDA (4)](#topic-14) · [Viz (4)](#topic-15) · [OOP (3)](#topic-16) · [BI (2)](#topic-17) · [Data Eng (2)](#topic-18) · [Microstructure (2)](#topic-19) · [A-B Test (1)](#topic-20) · [Collaboration (1)](#topic-21) · [Data (1)](#topic-22) · [Economics (1)](#topic-23) · [Infra (1)](#topic-24) · [OR (1)](#topic-25) · [Pandas (1)](#topic-26) · [Tools (1)](#topic-27)
 
 <a id="topic-1"></a>
 
@@ -189,8 +189,9 @@
 
 <a id="topic-5"></a>
 
-### AI (21건)
+### AI (22건)
 
+- [2026-12-19](../2026-12/2026-12-19.md) · AI 웹 검색 평가에서 정보 발견, 정답, 인용 근거 구분하기
 - [2026-12-18](../2026-12/2026-12-18.md) · 에이전트 검증의 종료 조건, 원유 지표와 항공사 연료비의 차이
 - [2026-12-17](../2026-12/2026-12-17.md) · Tool Calling의 실행 흐름과 검증, QR 코드의 오류 정정과 훼손 면적
 - [2026-12-16](../2026-12/2026-12-16.md) · MCP에서 도구 응답과 작업 결과 구분하기, Git 브랜치와 워크트리의 관계
