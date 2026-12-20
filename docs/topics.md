@@ -7,7 +7,7 @@
 날짜를 기억하지 못해도 주제로 기록을 찾을 수 있게 만든 색인입니다.
 각 기록 머리말의 단계 표기를 기준으로 정리합니다. [목차 갱신 기준](./index-format.md)
 
-[ML (48)](#topic-1) · [Quant (42)](#topic-2) · [DevOps (38)](#topic-3) · [Stats (30)](#topic-4) · [AI (22)](#topic-5) · [Python (21)](#topic-6) · [Data Engineering (13)](#topic-7) · [SQL (10)](#topic-8) · [AI DevOps (9)](#topic-9) · [Algo (7)](#topic-10) · [Git (5)](#topic-11) · [Math (5)](#topic-12) · [Product Analytics (5)](#topic-13) · [EDA (4)](#topic-14) · [Viz (4)](#topic-15) · [OOP (3)](#topic-16) · [BI (2)](#topic-17) · [Data Eng (2)](#topic-18) · [Microstructure (2)](#topic-19) · [A-B Test (1)](#topic-20) · [Collaboration (1)](#topic-21) · [Data (1)](#topic-22) · [Economics (1)](#topic-23) · [Infra (1)](#topic-24) · [OR (1)](#topic-25) · [Pandas (1)](#topic-26) · [Tools (1)](#topic-27)
+[ML (48)](#topic-1) · [Quant (43)](#topic-2) · [DevOps (39)](#topic-3) · [Stats (30)](#topic-4) · [AI (23)](#topic-5) · [Python (21)](#topic-6) · [Data Engineering (13)](#topic-7) · [SQL (10)](#topic-8) · [AI DevOps (9)](#topic-9) · [Algo (7)](#topic-10) · [Git (5)](#topic-11) · [Math (5)](#topic-12) · [Product Analytics (5)](#topic-13) · [EDA (4)](#topic-14) · [Viz (4)](#topic-15) · [OOP (3)](#topic-16) · [BI (2)](#topic-17) · [Data Eng (2)](#topic-18) · [Microstructure (2)](#topic-19) · [A-B Test (1)](#topic-20) · [Collaboration (1)](#topic-21) · [Data (1)](#topic-22) · [Economics (1)](#topic-23) · [Infra (1)](#topic-24) · [OR (1)](#topic-25) · [Pandas (1)](#topic-26) · [Tools (1)](#topic-27)
 
 <a id="topic-1"></a>
 
@@ -64,8 +64,9 @@
 
 <a id="topic-2"></a>
 
-### Quant (42건)
+### Quant (43건)
 
+- [2026-12-20](../2026-12/2026-12-20.md) · AI 출시 근거의 신뢰도, 작업 폴더 정리 전 의존성 확인, 결과를 보기 전 검증 기준 정하기
 - [2026-12-18](../2026-12/2026-12-18.md) · 에이전트 검증의 종료 조건, 원유 지표와 항공사 연료비의 차이
 - [2026-12-14](../2026-12/2026-12-14.md) · 긴 컨텍스트와 위키의 역할, 기업행사와 시점 기준 데이터
 - [2026-12-11](../2026-12/2026-12-11.md) · RAG 답변의 근거성과 회귀 검사, 강화학습의 에폭, 후보 선택 절차의 검증
@@ -111,8 +112,9 @@
 
 <a id="topic-3"></a>
 
-### DevOps (38건)
+### DevOps (39건)
 
+- [2026-12-20](../2026-12/2026-12-20.md) · AI 출시 근거의 신뢰도, 작업 폴더 정리 전 의존성 확인, 결과를 보기 전 검증 기준 정하기
 - [2026-12-16](../2026-12/2026-12-16.md) · MCP에서 도구 응답과 작업 결과 구분하기, Git 브랜치와 워크트리의 관계
 - [2026-12-13](../2026-12/2026-12-13.md) · 무리수와 초월수, 문서의 인용 필드, 코딩 에이전트의 하네스와 모델
 - [2026-12-08](../2026-12/2026-12-08.md) · RAG 검색과 생성의 분리, 실행 환경의 경계, 공매도와 가격 발견
@@ -189,8 +191,9 @@
 
 <a id="topic-5"></a>
 
-### AI (22건)
+### AI (23건)
 
+- [2026-12-20](../2026-12/2026-12-20.md) · AI 출시 근거의 신뢰도, 작업 폴더 정리 전 의존성 확인, 결과를 보기 전 검증 기준 정하기
 - [2026-12-19](../2026-12/2026-12-19.md) · AI 웹 검색 평가에서 정보 발견, 정답, 인용 근거 구분하기
 - [2026-12-18](../2026-12/2026-12-18.md) · 에이전트 검증의 종료 조건, 원유 지표와 항공사 연료비의 차이
 - [2026-12-17](../2026-12/2026-12-17.md) · Tool Calling의 실행 흐름과 검증, QR 코드의 오류 정정과 훼손 면적
