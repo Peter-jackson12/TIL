@@ -7,7 +7,7 @@
 날짜를 기억하지 못해도 주제로 기록을 찾을 수 있게 만든 색인입니다.
 각 기록 머리말의 단계 표기를 기준으로 정리합니다. [목차 갱신 기준](./index-format.md)
 
-[ML (48)](#topic-1) · [Quant (43)](#topic-2) · [DevOps (39)](#topic-3) · [Stats (30)](#topic-4) · [AI (23)](#topic-5) · [Python (21)](#topic-6) · [Data Engineering (13)](#topic-7) · [SQL (10)](#topic-8) · [AI DevOps (9)](#topic-9) · [Algo (7)](#topic-10) · [Git (5)](#topic-11) · [Math (5)](#topic-12) · [Product Analytics (5)](#topic-13) · [EDA (4)](#topic-14) · [Viz (4)](#topic-15) · [OOP (3)](#topic-16) · [BI (2)](#topic-17) · [Data Eng (2)](#topic-18) · [Microstructure (2)](#topic-19) · [A-B Test (1)](#topic-20) · [Collaboration (1)](#topic-21) · [Data (1)](#topic-22) · [Economics (1)](#topic-23) · [Infra (1)](#topic-24) · [OR (1)](#topic-25) · [Pandas (1)](#topic-26) · [Tools (1)](#topic-27)
+[ML (48)](#topic-1) · [Quant (43)](#topic-2) · [DevOps (39)](#topic-3) · [Stats (30)](#topic-4) · [AI (24)](#topic-5) · [Python (21)](#topic-6) · [Data Engineering (13)](#topic-7) · [SQL (10)](#topic-8) · [AI DevOps (9)](#topic-9) · [Algo (7)](#topic-10) · [Git (5)](#topic-11) · [Math (5)](#topic-12) · [Product Analytics (5)](#topic-13) · [EDA (4)](#topic-14) · [Viz (4)](#topic-15) · [OOP (3)](#topic-16) · [BI (2)](#topic-17) · [Data Eng (2)](#topic-18) · [Economics (2)](#topic-19) · [Microstructure (2)](#topic-20) · [A-B Test (1)](#topic-21) · [Collaboration (1)](#topic-22) · [Data (1)](#topic-23) · [Infra (1)](#topic-24) · [OR (1)](#topic-25) · [Pandas (1)](#topic-26) · [Tools (1)](#topic-27)
 
 <a id="topic-1"></a>
 
@@ -191,8 +191,9 @@
 
 <a id="topic-5"></a>
 
-### AI (23건)
+### AI (24건)
 
+- [2026-12-21](../2026-12/2026-12-21.md) · 코딩 에이전트의 관리 계층과 실행 계층, 지급준비금과 자기자본 구분하기
 - [2026-12-20](../2026-12/2026-12-20.md) · AI 출시 근거의 신뢰도, 작업 폴더 정리 전 의존성 확인, 결과를 보기 전 검증 기준 정하기
 - [2026-12-19](../2026-12/2026-12-19.md) · AI 웹 검색 평가에서 정보 발견, 정답, 인용 근거 구분하기
 - [2026-12-18](../2026-12/2026-12-18.md) · 에이전트 검증의 종료 조건, 원유 지표와 항공사 연료비의 차이
@@ -374,34 +375,35 @@
 
 <a id="topic-19"></a>
 
+### Economics (2건)
+
+- [2026-12-21](../2026-12/2026-12-21.md) · 코딩 에이전트의 관리 계층과 실행 계층, 지급준비금과 자기자본 구분하기
+- [2026-11-24](../2026-11/2026-11-24.md) · 이미지 임베딩·ResNet18·군집화·객체 탐지 오류 분석, AI 하네스·구독제, 경매·메커니즘 디자인·복리 비대칭
+
+<a id="topic-20"></a>
+
 ### Microstructure (2건)
 
 - [2026-11-16](../2026-11/2026-11-16.md) · Transformer Q/K/V·KV 캐시·MLP, CNN/OCR·DB·API, 시가 단일가와 스캘핑 전략 검증
 - [2026-09-11](../2026-09/2026-09-11.md) · PostgreSQL 윈도우 함수 딥다이브(GROUP BY 대비 행 보존성, 순위 3종·NTILE 사분위수, 프레임 이동평균·LAG/LEAD, CBO Window…
 
-<a id="topic-20"></a>
+<a id="topic-21"></a>
 
 ### A-B Test (1건)
 
 - [2026-09-17](../2026-09/2026-09-17.md) · Pearson·단순회귀 $R^2$ 수리 연결, Cookie Cats A/B 랜덤화·SRM 진단과 MDE-Power 표본설계, Stock NXT venue 판정·…
 
-<a id="topic-21"></a>
+<a id="topic-22"></a>
 
 ### Collaboration (1건)
 
 - [2026-10-19](../2026-10/2026-10-19.md) · earthquake 제출 마감일의 상태 기록과 팀원 자료·README의 main 반영 (T29·팀 최종 모델은 팀원 자료 대기), stock venv .pth…
 
-<a id="topic-22"></a>
+<a id="topic-23"></a>
 
 ### Data (1건)
 
 - [2026-09-08](../2026-09/2026-09-08.md) · 100만 행 불균형 분류 6단계 진화(Threshold 0.22 튜닝·비대칭 Pseudo-Labeling 8.9만 건 증강·시간 역산 복원), K-Means 거…
-
-<a id="topic-23"></a>
-
-### Economics (1건)
-
-- [2026-11-24](../2026-11/2026-11-24.md) · 이미지 임베딩·ResNet18·군집화·객체 탐지 오류 분석, AI 하네스·구독제, 경매·메커니즘 디자인·복리 비대칭
 
 <a id="topic-24"></a>
 
