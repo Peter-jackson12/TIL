@@ -1,6 +1,12 @@
 """목차 형식과 직접 편집 결과를 검증하는 표준 라이브러리 테스트."""
 
+import shutil
+import subprocess
+import sys
+import tempfile
 import unittest
+from pathlib import Path
+from unittest.mock import patch
 
 import build_index as index
 
@@ -85,6 +91,84 @@ class IndexTests(unittest.TestCase):
     def test_missing_marker_fails(self):
         with self.assertRaises(SystemExit):
             index.replace_index_block("no marker", "replacement")
+
+
+class YearBoundaryTests(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.base = Path(temp.name)
+        self.tools = self.base / "tools"
+        self.tools.mkdir()
+        shutil.copyfile(index.__file__, self.tools / "build_index.py")
+        (self.base / "README.md").write_text(
+            f"before\n{index.INDEX_BEGIN}\nold\n{index.INDEX_END}\nafter\n",
+            encoding="utf-8",
+        )
+
+    def put(self, month, name, stage="ML", subject="배운 내용"):
+        path = self.base / month / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(
+            f"> **단계:** {stage}<br>\n> **주제:** {subject}\n",
+            encoding="utf-8",
+        )
+
+    def run_index(self, *args):
+        return subprocess.run(
+            [sys.executable, str(self.tools / "build_index.py"), *args],
+            capture_output=True, text=True, encoding="utf-8",
+        )
+
+    def test_discovers_only_valid_matching_date_paths_across_years(self):
+        self.put("2026-12", "2026-12-31.md")
+        self.put("2027-01", "2027-01-01.md", "Stats / ML")
+        self.put("2028-02", "2028-02-29.md", "Quant")
+        self.put("2027-01", "README.md")
+        self.put("2027-01", "2027-01-notes.md")
+        self.put("2027-01", "2027-01-02-draft.md")
+        self.put("2027-02", "2027-01-02.md")
+        self.put("2027-02", "2027-02-29.md")
+        self.put("2027-13", "2027-13-01.md")
+        self.put("inbox", "2027-01-03.md")
+        with patch.object(index, "BASE", self.base), patch.object(
+            index, "LEGACY_FILE", self.tools / "legacy_index.tsv"
+        ):
+            entries, missing = index.read_entries()
+        self.assertEqual(missing, [])
+        self.assertEqual([e["date"] for e in entries],
+                         ["2026-12-31", "2027-01-01", "2028-02-29"])
+        self.assertEqual(entries[1]["stage"], "Stats / ML")
+
+    def test_cli_detects_stale_indexes_when_new_year_entry_added(self):
+        self.put("2026-12", "2026-12-31.md", "ML", "연말 기록")
+        self.assertEqual(self.run_index().returncode, 0)
+        self.assertEqual(self.run_index("--check").returncode, 0)
+        self.put("2027-01", "2027-01-01.md", "Stats / ML", "가" * 91)
+        stale = self.run_index("--check")
+        self.assertEqual(stale.returncode, 1, stale.stdout + stale.stderr)
+        for name in ("README.md", "2026-12/README.md", "2027-01/README.md", "docs/topics.md"):
+            self.assertIn(name, stale.stderr)
+        self.assertFalse((self.base / "2027-01/README.md").exists())
+        self.assertEqual(self.run_index().returncode, 0)
+        check = self.run_index("--check")
+        self.assertEqual(check.returncode, 0, check.stderr)
+        self.assertIn("기록 2건", check.stdout)
+        readme = (self.base / "README.md").read_text(encoding="utf-8")
+        self.assertLess(readme.index("2027-01-01"), readme.index("2026-12-31"))
+        self.assertIn("| [**2027-01 →**](./2027-01/README.md) | 1건 | Stats · ML |", readme)
+        self.assertIn("**기록 2건.**", readme)
+        self.assertTrue(readme.startswith("before\n"))
+        self.assertTrue(readme.endswith("after\n"))
+        dec = (self.base / "2026-12/README.md").read_text(encoding="utf-8")
+        jan = (self.base / "2027-01/README.md").read_text(encoding="utf-8")
+        self.assertIn("[2027-01 →](../2027-01/README.md)", dec)
+        self.assertIn("[← 2026-12](../2026-12/README.md)", jan)
+        self.assertIn("[**01**](./2027-01-01.md)", jan)
+        topics = (self.base / "docs/topics.md").read_text(encoding="utf-8")
+        self.assertIn("[ML (2)](#topic-1) · [Stats (1)](#topic-2)", topics)
+        self.assertEqual(topics.count("[2027-01-01](../2027-01/2027-01-01.md)"), 2)
+        self.assertIn("가" * 89 + "…", topics)
 
 
 if __name__ == "__main__":
