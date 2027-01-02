@@ -23,6 +23,7 @@ import argparse
 import re
 import sys
 from collections import Counter, defaultdict
+from datetime import date as calendar_date
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent
@@ -44,8 +45,15 @@ def read_entries():
             legacy[date.strip()] = (stage.strip(), subject.strip())
 
     entries, missing = [], []
-    for path in sorted(BASE.glob("2026-*/2026-*.md")):
+    pattern = "[0-9][0-9][0-9][0-9]-[0-9][0-9]/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].md"
+    for path in sorted(BASE.glob(pattern)):
         date = path.stem
+        if not path.is_file() or path.parent.name != date[:7]:
+            continue
+        try:
+            calendar_date.fromisoformat(date)
+        except ValueError:
+            continue
         text = path.read_text(encoding="utf-8-sig")
         stage = find_field(text, "단계")
         subject = find_field(text, "주제")
