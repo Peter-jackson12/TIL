@@ -7,12 +7,13 @@
 날짜를 기억하지 못해도 주제로 기록을 찾을 수 있게 만든 색인입니다.
 각 기록 머리말의 단계 표기를 기준으로 정리합니다. [목차 갱신 기준](./index-format.md)
 
-[ML (50)](#topic-1) · [Quant (44)](#topic-2) · [DevOps (42)](#topic-3) · [Stats (31)](#topic-4) · [AI (30)](#topic-5) · [Python (22)](#topic-6) · [Data Engineering (13)](#topic-7) · [SQL (10)](#topic-8) · [AI DevOps (9)](#topic-9) · [Algo (7)](#topic-10) · [Git (5)](#topic-11) · [Math (5)](#topic-12) · [Product Analytics (5)](#topic-13) · [EDA (4)](#topic-14) · [Viz (4)](#topic-15) · [Economics (3)](#topic-16) · [OOP (3)](#topic-17) · [BI (2)](#topic-18) · [Data Eng (2)](#topic-19) · [Microstructure (2)](#topic-20) · [A-B Test (1)](#topic-21) · [Collaboration (1)](#topic-22) · [Data (1)](#topic-23) · [Infra (1)](#topic-24) · [OR (1)](#topic-25) · [Pandas (1)](#topic-26) · [Tools (1)](#topic-27)
+[ML (51)](#topic-1) · [Quant (45)](#topic-2) · [DevOps (42)](#topic-3) · [Stats (32)](#topic-4) · [AI (30)](#topic-5) · [Python (22)](#topic-6) · [Data Engineering (13)](#topic-7) · [SQL (10)](#topic-8) · [AI DevOps (9)](#topic-9) · [Algo (7)](#topic-10) · [Git (5)](#topic-11) · [Math (5)](#topic-12) · [Product Analytics (5)](#topic-13) · [EDA (4)](#topic-14) · [Viz (4)](#topic-15) · [Economics (3)](#topic-16) · [OOP (3)](#topic-17) · [BI (2)](#topic-18) · [Data Eng (2)](#topic-19) · [Microstructure (2)](#topic-20) · [A-B Test (1)](#topic-21) · [Collaboration (1)](#topic-22) · [Data (1)](#topic-23) · [Infra (1)](#topic-24) · [OR (1)](#topic-25) · [Pandas (1)](#topic-26) · [Tools (1)](#topic-27)
 
 <a id="topic-1"></a>
 
-### ML (50건)
+### ML (51건)
 
+- [2027-01-02](../2027-01/2027-01-02.md) · 개장 가격 연구의 실행 가능성, 이벤트 시간 순서와 PCA의 예측력 구분
 - [2026-12-31](../2026-12/2026-12-31.md) · API 서빙의 입력·오류·예측 검증, AI 평가의 비교 조건, 통계적 선택 편향과 위험조정 수익률
 - [2026-12-30](../2026-12/2026-12-30.md) · MLflow 평가와 실행 추적, 모델 서빙·컨테이너 검증, AI Agent의 결과 검증
 - [2026-12-15](../2026-12/2026-12-15.md) · 워크플로와 에이전트의 차이, 입력 검증, 최소 대조쌍으로 모델 평가하기
@@ -66,8 +67,9 @@
 
 <a id="topic-2"></a>
 
-### Quant (44건)
+### Quant (45건)
 
+- [2027-01-02](../2027-01/2027-01-02.md) · 개장 가격 연구의 실행 가능성, 이벤트 시간 순서와 PCA의 예측력 구분
 - [2026-12-31](../2026-12/2026-12-31.md) · API 서빙의 입력·오류·예측 검증, AI 평가의 비교 조건, 통계적 선택 편향과 위험조정 수익률
 - [2026-12-20](../2026-12/2026-12-20.md) · AI 출시 근거의 신뢰도, 작업 폴더 정리 전 의존성 확인, 결과를 보기 전 검증 기준 정하기
 - [2026-12-18](../2026-12/2026-12-18.md) · 에이전트 검증의 종료 조건, 원유 지표와 항공사 연료비의 차이
@@ -162,8 +164,9 @@
 
 <a id="topic-4"></a>
 
-### Stats (31건)
+### Stats (32건)
 
+- [2027-01-02](../2027-01/2027-01-02.md) · 개장 가격 연구의 실행 가능성, 이벤트 시간 순서와 PCA의 예측력 구분
 - [2026-12-31](../2026-12/2026-12-31.md) · API 서빙의 입력·오류·예측 검증, AI 평가의 비교 조건, 통계적 선택 편향과 위험조정 수익률
 - [2026-12-12](../2026-12/2026-12-12.md) · 퍼플렉시티와 작업 벤치마크, 모델 리뷰의 사용량과 품질 비교
 - [2026-12-11](../2026-12/2026-12-11.md) · RAG 답변의 근거성과 회귀 검사, 강화학습의 에폭, 후보 선택 절차의 검증
